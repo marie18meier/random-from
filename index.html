@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Weiterleitung…</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+<p>Du wirst automatisch weitergeleitet…</p>
+
+<script>
+  const forms = [
+    "https://forms.gle/qdqggXX1C9QAEd3k6",
+    "https://forms.gle/vHB6YHC6f8E2reVq8",
+    "https://forms.gle/tbovQh4htmix7vof8"
+  ];
+
+  const randomIndex = Math.floor(Math.random() * forms.length);
+  window.location.replace(forms[randomIndex]);
+</script>
+
+</body>
+</html>

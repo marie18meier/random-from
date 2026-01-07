@@ -10,14 +10,18 @@
 <p>Du wirst automatisch weitergeleitet…</p>
 
 <script>
+  // Lange Google-Forms-Links (wichtig!)
   const forms = [
-    "https://forms.gle/qdqggXX1C9QAEd3k6",
-    "https://forms.gle/vHB6YHC6f8E2reVq8",
-    "https://forms.gle/tbovQh4htmix7vof8"
+    "https://docs.google.com/forms/d/e/1FAIpQLSdqyykIfDwMlNG-7b1_Ps7jgOTtc02JK55c8ENAfsNPDOV0Dg/viewform?usp=header",
+    "https://docs.google.com/forms/d/e/1FAIpQLScFjqlZHHWf6k0xuLCyhKTmwd1TmmNewIOE3RzLBqTH5sXhSw/viewform?usp=header",
+    "https://docs.google.com/forms/d/e/1FAIpQLSf5mzT8_eeS4WGqkwPECQt2Fbd9ZxvqTw9wMraWSldMvVuQqg/viewform?usp=header"
   ];
 
+  // Zufällige Auswahl
   const randomIndex = Math.floor(Math.random() * forms.length);
-  window.location.replace(forms[randomIndex]);
+
+  // Weiterleitung
+  window.location.href = forms[randomIndex];
 </script>
 
 </body>
